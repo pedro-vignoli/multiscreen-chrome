@@ -70,4 +70,4 @@ Os testes precisam do Node 24+ e do Google Chrome. Veja `tests/README.md`.
 
 ## Licença
 
-MIT. Use, modifique e compartilhe à vontade.
+[PolyForm Noncommercial 1.0.0](LICENSE). Livre para usar, modificar e compartilhar para fins pessoais e não comerciais. Vender ou usar comercialmente não é permitido.
