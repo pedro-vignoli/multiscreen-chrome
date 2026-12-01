@@ -6,6 +6,10 @@
 
 Extensão do Chrome (Manifest V3) para ver até 5 sites lado a lado numa aba só, ou espalhar janelas pelos monitores.
 
+## Por que existe
+
+Foi criada para jogos idle de navegador. Muitos deixam ter mais de uma conta aberta ao mesmo tempo, e manter vários jogos e contas abertos costuma virar um monte de abas. O MultiScreen junta tudo numa tela só, e uma tela anônima pode usar um login diferente das outras. Foi pensada para rodar bem em PC médio: as telas carregam uma de cada vez, e as que você não está usando param de ser desenhadas.
+
 ## Destaques
 
 - **Layouts**: 7 layouts de 2 a 5 telas. Arraste as divisórias para redimensionar e a barra de uma tela para trocar de lugar. Trocar para um layout com o mesmo número de telas, ou mais, não recarrega os sites.

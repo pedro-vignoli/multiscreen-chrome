@@ -6,6 +6,10 @@
 
 Chrome extension (Manifest V3) to see up to 5 websites side by side in a single tab, or spread windows across your monitors.
 
+## Why
+
+It was made for browser idle games. Many of them allow more than one account at the same time, and keeping several games and accounts open usually means a pile of tabs. MultiScreen puts them all on one screen, and a private screen can use a different login from the others. It was built to run well on a mid-range PC: screens load one at a time, and the ones you are not using stop being drawn.
+
 ## Highlights
 
 - **Layouts**: 7 layouts from 2 to 5 screens. Drag the dividers to resize, and drag a screen's bar to swap places. Switching to a layout with the same number of screens, or more, does not reload the sites.
