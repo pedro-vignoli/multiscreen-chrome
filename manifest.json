@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "MultiScreen",
+  "version": "1.2",
+  "description": "Veja várias páginas lado a lado numa aba só, ou espalhe janelas pelos monitores.",
+  "permissions": ["storage", "declarativeNetRequest", "system.display", "webNavigation", "favicon", "scripting", "contextMenus"],
+  "host_permissions": ["<all_urls>"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "Abrir MultiScreen" },
+  "declarative_net_request": {
+    "rule_resources": [{ "id": "frames", "enabled": true, "path": "rules.json" }]
+  }
+}

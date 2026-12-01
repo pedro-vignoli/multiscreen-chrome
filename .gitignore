@@ -1,0 +1,17 @@
+# Segredos
+.env
+.env.*
+
+# Gerado pelo Chrome ao carregar a extensao
+_metadata/
+
+# Saida dos testes (fotos e log)
+*.png
+tests/log.txt
+
+# Node / editor / SO
+node_modules/
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
